@@ -2,8 +2,7 @@ Error:  java.lang.NoClassDefFoundError: anywheresoftware.b4h.okhttp.OkHttpClient
 	
 Acontece quando a Library OkHttpUtils2 está em conflito com outra library.
 	
-Como Corrigir:	
-
+Como Corrigir:
 	
 a) Retire as librarys que não estão sendo utilizadas.
 b) Pegue um projeto que esta funcionando compare as librarys que estão nele e deixe iguais.
